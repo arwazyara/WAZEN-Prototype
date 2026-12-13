@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Wazen | تسجيل الدخول</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--purple)"/><stop offset="1" style="stop-color:var(--pink)"/></linearGradient>
+<symbol id="logo" viewBox="0 0 64 64"><g fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="9" r="3"/><path d="M32 12v40M21 55h22M10 18h44M10 18L4 36M10 18l6 18M54 18l6 18M54 18l-6 18M3 36h18c0 6-4 10-9 10S3 42 3 36zM43 36h18c0 6-4 10-9 10s-9-4-9-10z"/></g></symbol></defs></svg>
+
+<nav>
+  <a class="brand" href="index.html"><svg><use href="#logo"/></svg>WAZEN</a>
+  <div class="tools"><button id="lang">English</button><button id="theme" aria-label="theme">◐</button></div>
+</nav>
+
+<main class="auth-wrap">
+  <div class="box">
+    <svg class="logo-big"><use href="#logo"/></svg>
+    <div class="tabs">
+      <button class="tab on" data-t="login" data-ar="تسجيل دخول" data-en="Login">تسجيل دخول</button>
+      <button class="tab" data-t="signup" data-ar="حساب جديد" data-en="Sign up">حساب جديد</button>
+    </div>
+
+    <form id="login">
+      <label><span data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span><input type="email" name="email" required></label>
+      <label><span data-ar="كلمة المرور" data-en="Password">كلمة المرور</span><input type="password" name="password" required minlength="6"></label>
+      <button class="btn" type="submit" data-ar="دخول" data-en="Login">دخول</button>
+    </form>
+
+    <form id="signup" hidden>
+      <label><span data-ar="الاسم الكامل" data-en="Full name">الاسم الكامل</span><input type="text" name="name" required></label>
+      <label><span data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span><input type="email" name="email" required></label>
+      <label><span data-ar="كلمة المرور" data-en="Password">كلمة المرور</span><input type="password" name="password" required minlength="6"></label>
+      <label><span data-ar="تأكيد كلمة المرور" data-en="Confirm password">تأكيد كلمة المرور</span><input type="password" name="confirm" required minlength="6"></label>
+      <button class="btn" type="submit" data-ar="إنشاء حساب" data-en="Create account">إنشاء حساب</button>
+    </form>
+
+    <p id="msg" class="msg"></p>
+  </div>
+</main>
+
+<script src="app.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

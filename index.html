@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Wazen | وازن</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--purple)"/><stop offset="1" style="stop-color:var(--pink)"/></linearGradient>
+<symbol id="logo" viewBox="0 0 64 64"><g fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="9" r="3"/><path d="M32 12v40M21 55h22M10 18h44M10 18L4 36M10 18l6 18M54 18l6 18M54 18l-6 18M3 36h18c0 6-4 10-9 10S3 42 3 36zM43 36h18c0 6-4 10-9 10s-9-4-9-10z"/></g></symbol></defs></svg>
+
+<nav>
+  <a class="brand" href="#top"><svg><use href="#logo"/></svg>WAZEN</a>
+  <div class="links">
+    <a href="#how" data-ar="كيف يعمل" data-en="How it works">كيف يعمل</a>
+    <a href="#features" data-ar="المميزات" data-en="Features">المميزات</a>
+    <a href="#ai" data-ar="الذكاء الاصطناعي" data-en="AI">الذكاء الاصطناعي</a>
+    <a href="#team" data-ar="الفريق" data-en="Team">الفريق</a>
+  </div>
+  <div class="tools">
+    <button id="lang">English</button><button id="theme" aria-label="theme">◐</button>
+    <a class="login" href="login.html" data-ar="دخول" data-en="Login">دخول</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <svg class="logo-big"><use href="#logo"/></svg>
+    <div class="word">WAZEN</div>
+    <h1 id="title" data-ar="وازن مصروفاتك بكل سهولة" data-en="Balance your spending… and relax">وازن مصروفاتك بكل سهولة</h1>
+    <p class="sub"><span>أدر مصروفاتك بذكاء وحقق أهدافك المالية</span><span dir="ltr">Manage Your Expenses Smartly</span></p>
+    <a class="star" href="login.html"><span class="in" data-ar="ابدأ الآن" data-en="Start now">ابدأ الآن</span></a>
+
+    <div class="dash reveal">
+      <div class="kpis">
+        <div><small data-ar="إجمالي المصاريف" data-en="Total spent">إجمالي المصاريف</small><b><span class="num" data-to="2450">2450</span> ₪</b></div>
+        <div><small data-ar="المتبقي من الميزانية" data-en="Budget left">المتبقي من الميزانية</small><b><span class="num" data-to="1550">1550</span> ₪</b></div>
+        <div><small data-ar="توقع الشهر الجاي" data-en="Next month">توقع الشهر الجاي</small><b><span class="num" data-to="2600">2600</span> ₪</b></div>
+      </div>
+      <div class="charts"><div class="donut"></div><div class="bars"><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:45%"></i><i style="--h:95%"></i><i style="--h:65%"></i><i style="--h:75%"></i></div></div>
+      <p class="note" data-ar="بيانات تجريبية للعرض" data-en="Sample data for display">بيانات تجريبية للعرض</p>
+    </div>
+  </div>
+</header>
+
+<section id="how"><div class="wrap">
+  <h2 class="reveal" data-ar="كيف يعمل وازن؟" data-en="How does Wazen work?">كيف يعمل وازن؟</h2>
+  <div class="grid">
+    <div class="card reveal"><i>1</i><b data-ar="سجّل مصروفك" data-en="Log your expense">سجّل مصروفك</b><p data-ar="أضفه يدوياً أو ارفع صورة الفاتورة." data-en="Add it manually or upload a receipt photo.">أضفه يدوياً أو ارفع صورة الفاتورة.</p></div>
+    <div class="card reveal"><i>2</i><b data-ar="الذكاء الاصطناعي يحلّل" data-en="AI analyzes">الذكاء الاصطناعي يحلّل</b><p data-ar="يصنّف المصروف تلقائياً ويرصد الأنماط." data-en="It categorizes automatically and spots patterns.">يصنّف المصروف تلقائياً ويرصد الأنماط.</p></div>
+    <div class="card reveal"><i>3</i><b data-ar="شوف تقاريرك" data-en="See your reports">شوف تقاريرك</b><p data-ar="رسوم وتوقعات تساعدك تحقق أهدافك." data-en="Charts and forecasts to reach your goals.">رسوم وتوقعات تساعدك تحقق أهدافك.</p></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2 class="reveal" data-ar="كل اللي بتحتاجه بمكان واحد" data-en="Everything you need in one place">كل اللي بتحتاجه بمكان واحد</h2>
+  <div class="grid">
+    <a class="card reveal" href="add-expense.html"><i>➕</i><b data-ar="أضف مصروف" data-en="Add expense">أضف مصروف</b></a>
+    <a class="card reveal" href="receipt.html"><i>📷</i><b data-ar="ارفع فاتورة" data-en="Upload a receipt">ارفع فاتورة</b></a>
+    <a class="card reveal" href="budget.html"><i>🎯</i><b data-ar="ميزانيتي" data-en="My budget">ميزانيتي</b></a>
+    <a class="card reveal" href="reports.html"><i>📊</i><b data-ar="تقاريري" data-en="My reports">تقاريري</b></a>
+    <a class="card reveal" href="ask.html"><i>🤖</i><b data-ar="اسأل وازن" data-en="Ask Wazen">اسأل وازن</b></a>
+    <a class="card reveal" href="forecast.html"><i>🔮</i><b data-ar="توقع الشهر الجاي" data-en="Next month forecast">توقع الشهر الجاي</b></a>
+  </div>
+</div></section>
+
+<section id="ai"><div class="wrap">
+  <h2 class="reveal" data-ar="الذكاء الاصطناعي بوازن" data-en="AI in Wazen">الذكاء الاصطناعي بوازن</h2>
+  <div class="grid">
+    <div class="card reveal"><b data-ar="تصنيف تلقائي" data-en="Auto categorization">تصنيف تلقائي</b><p data-ar="يحدد فئة المصروف بدون ما تختار." data-en="Detects the category without you choosing.">يحدد فئة المصروف بدون ما تختار.</p></div>
+    <div class="card reveal"><b data-ar="توقع الشهر الجاي" data-en="Monthly forecast">توقع الشهر الجاي</b><p data-ar="نموذج تعلم آلة يتوقع مصاريفك." data-en="A machine learning model predicts your spending.">نموذج تعلم آلة يتوقع مصاريفك.</p></div>
+    <div class="card reveal"><b data-ar="كشف الشذوذ" data-en="Anomaly detection">كشف الشذوذ</b><p data-ar="ينبهك لأي مصروف غير طبيعي." data-en="Alerts you to unusual spending.">ينبهك لأي مصروف غير طبيعي.</p></div>
+  </div>
+  <div class="demo reveal">
+    <h3 data-ar="جرّب ديمو (تقديري فقط)" data-en="Try a demo (estimate only)">جرّب ديمو (تقديري فقط)</h3>
+    <label><span data-ar="طعام" data-en="Food">طعام</span><input type="range" min="0" max="1500" value="700"><output></output></label>
+    <label><span data-ar="مواصلات" data-en="Transport">مواصلات</span><input type="range" min="0" max="1500" value="400"><output></output></label>
+    <label><span data-ar="تسوق" data-en="Shopping">تسوق</span><input type="range" min="0" max="1500" value="900"><output></output></label>
+    <div class="bars big"><i></i><i></i><i></i></div>
+    <p><span data-ar="الإجمالي:" data-en="Total:">الإجمالي:</span> <b id="tot"></b> ₪ &nbsp;|&nbsp; <span data-ar="توقع الشهر الجاي:" data-en="Next month:">توقع الشهر الجاي:</span> <b id="fc"></b> ₪</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="reveal" data-ar="التقنيات المستخدمة" data-en="Technologies used">التقنيات المستخدمة</h2>
+  <div class="chips reveal"><span>Python</span><span>Flask</span><span>SQLite</span><span>Machine Learning</span><span>HTML / CSS / JS</span><span>GSAP</span></div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <h2 class="reveal" data-ar="الفريق" data-en="Team">الفريق</h2>
+  <div class="grid">
+    <div class="card reveal"><b data-ar="أروى زيارة" data-en="Arwa Ziyara">أروى زيارة</b><p data-ar="طالبة، مسار الذكاء الاصطناعي" data-en="Student, AI track">طالبة، مسار الذكاء الاصطناعي</p></div>
+    <div class="card reveal"><b data-ar="فرح شبير" data-en="Farah Shubair">فرح شبير</b><p data-ar="طالبة، مسار الذكاء الاصطناعي" data-en="Student, AI track">طالبة، مسار الذكاء الاصطناعي</p></div>
+    <div class="card reveal"><b data-ar="د. ______" data-en="Dr. ______">د. ______</b><p data-ar="المشرف" data-en="Supervisor">المشرف</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap faq">
+  <h2 class="reveal" data-ar="أسئلة شائعة" data-en="FAQ">أسئلة شائعة</h2>
+  <details class="reveal"><summary data-ar="هل بياناتي خاصة؟" data-en="Is my data private?">هل بياناتي خاصة؟</summary><p data-ar="نعم، كل مستخدم يشوف بياناته فقط." data-en="Yes, each user sees only their own data.">نعم، كل مستخدم يشوف بياناته فقط.</p></details>
+  <details class="reveal"><summary data-ar="هل الموقع مجاني؟" data-en="Is it free?">هل الموقع مجاني؟</summary><p data-ar="نعم، هو مشروع تخرج." data-en="Yes, it is a graduation project.">نعم، هو مشروع تخرج.</p></details>
+</div></section>
+
+<footer>WAZEN © 2026 &nbsp;|&nbsp; <span data-ar="مشروع تخرج - مسار الذكاء الاصطناعي" data-en="Graduation project - AI track">مشروع تخرج - مسار الذكاء الاصطناعي</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
